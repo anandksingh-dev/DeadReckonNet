@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+backend/data/raw/*
+backend/data/processed/*
+
+# Model files
+*.pkl
+*.pt
+*.pth
+*.onnx
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
